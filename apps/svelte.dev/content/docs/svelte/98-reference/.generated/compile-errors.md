@@ -399,18 +399,6 @@ Invalid selector
 Cannot declare a variable with the same name as an import from `<script module>`
 ```
 
-### declaration_tag_invalid_type
-
-```
-Declaration tags must be `let` or `const` declarations
-```
-
-### declaration_tag_no_legacy_mode
-
-```
-Declaration tags cannot be used in legacy mode
-```
-
 ### derived_invalid_export
 
 ```
@@ -615,6 +603,12 @@ Cannot use `await` in deriveds and template expressions, or at the top level of 
 
 ```
 Imports of `svelte/internal/*` are forbidden. It contains private runtime code which is subject to change without notice. If you're importing from `svelte/internal/*` to work around a limitation of Svelte, please open an issue at https://github.com/sveltejs/svelte and explain your use case
+```
+
+### incompatible_with_custom_renderer
+
+```
+%message% is not compatible with `customRenderer`
 ```
 
 ### inspect_trace_generator
